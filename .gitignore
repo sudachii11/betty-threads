@@ -1,0 +1,51 @@
+
+# =====================================
+# BETTY THREAD - GIT IGNORE
+# =====================================
+
+# Private configuration and credentials
+/config/database.php
+/config/google_oauth.php
+/config/mail.php
+
+# Environment variables and secrets
+.env
+.env.*
+!.env.example
+
+# Backup and temporary files
+*.bak
+*.tmp
+*.old
+*.backup
+
+# Database backups (not the sample database)
+/database/backups/
+/database/backup/
+
+# Private uploads and temporary files
+/uploads/temp/
+/uploads/tmp/
+
+# Logs
+*.log
+
+# Editor settings
+.vscode/
+.idea/
+
+# Operating system files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Backup folders
+/backups/
+
+# Temporary testing and recovery scripts
+/api_test_schema.php
+/test_admin_email.php
+/test_notification_preferences.php
+/test_smtp.php
+/recover_admin.php
+/force_reset_password.php

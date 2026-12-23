@@ -1,0 +1,13 @@
+2026-07-19 13:35:49 | buenaoromario4@gmail.com | OTP: 054033
+2026-07-19 13:37:51 | buenaoromario4@gmail.com | OTP: 654984
+2026-07-19 13:43:59 | buenaoromario4@gmail.com | OTP: 704425
+2026-07-20 08:55:50 | buenaoromario4@gmail.com | OTP: 181638 | SMTP Error: connect_host
+2026-07-20 08:56:53 | buenaoromario4@gmail.com | OTP: 665223 | SMTP Error: connect_host
+2026-07-20 09:15:25 | buenaoromario4@gmail.com | OTP: 800004 | SMTP Error: invalid_address (From): mario
+2026-07-20 09:21:09 | buenaoromario4@gmail.com | OTP: 962198 | SMTP Error: connect_host
+2026-07-20 09:25:51 | buenaoromario4@gmail.com | OTP: 741510 | SMTP Error: authenticate
+2026-07-20 09:45:57 | cprojects699@gmail.com | OTP: 695957 | SMTP Error: authenticate
+2026-07-20 09:53:51 | cprojects699@gmail.com | OTP: 370151 | SMTP Error: authenticate
+2026-07-20 09:56:12 | cprojects699@gmail.com | OTP: 022080 | SMTP Error: authenticate
+2026-07-20 10:02:04 | cprojects699@gmail.com | OTP: 691571 | SMTP Error: authenticate
+2026-09-20 16:50:18 |  | OTP: 020450 | SMTP Error: Invalid address:  (to): 

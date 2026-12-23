@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="100%" height="100%">
+  <rect width="128" height="128" fill="#E4E6EB"/>
+  <!-- Head & Shoulders silhouette (Classic Facebook silhouette) -->
+  <path fill="#65676B" d="M64 26a24 24 0 1 0 0 48 24 24 0 0 0 0-48zm0 56c-24.3 0-46 14.8-54 36.5 3.5 3.8 7.4 7.2 11.7 10.2 6.6-17.1 23-28.7 42.3-28.7s35.7 11.6 42.3 28.7c4.3-3 8.2-6.4 11.7-10.2C110 96.8 88.3 82 64 82z"/>
+</svg>
+
